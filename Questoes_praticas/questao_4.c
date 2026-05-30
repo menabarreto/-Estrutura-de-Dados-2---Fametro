@@ -4,7 +4,7 @@ void dobrar(int *num) {
 }
 int main() {
     int valor;
-    printf("Digite um numero inteiro: ");
+    printf("Digite um nÃºmero inteiro: ");
     scanf("%d", &valor);
     printf("Antes de dobrar: %d\n", valor);
     dobrar(&valor);
